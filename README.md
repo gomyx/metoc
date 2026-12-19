@@ -29,7 +29,7 @@ Single file, standard library only. Works on Python 3.10 or newer.
 ## Running it
 
 ```sh
-python -m metoc sample.tls
+python3 src/main.py sample.tls
 ```
 
 From code:
